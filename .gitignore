@@ -1,0 +1,19 @@
+# Dependencies & builds
+node_modules/
+dist/
+.vite/
+
+# Environment overrides & secrets
+.env.local
+.env.*.local
+backend/.env.local
+backend/.env.*.local
+
+# Deliverables with credentials or archives
+livrables/1_Fiche_Acces_Identifiants.md
+*.zip
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
